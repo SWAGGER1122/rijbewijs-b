@@ -218,3 +218,5 @@ label.fld input { margin-top: 6px; }
 .err { color: var(--red); font-size: .9rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+.tbl td .meter { min-width: 72px; }
