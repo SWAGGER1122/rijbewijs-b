@@ -1,0 +1,1 @@
+{ "rewrites": [{ "source": "/((?!signs/|assets/|manifest|icon|favicon).*)", "destination": "/index.html" }] }
